@@ -1,0 +1,58 @@
+[
+  {
+    "nome": "usenaka.com",
+    "categoria": "loja",
+    "tags": ["Vinicius"],
+    "descricao": "Loja de roupas em modelo novo.",
+    "thumb": "img/loja/usenaka.png",
+    "link": "https://usenaka.com/"
+  },
+  {
+    "nome": "ceramicadareserva.com.br",
+    "categoria": "institucional",
+    "tags": ["Vinicius"],
+    "descricao": "Institucional feito para simular loja.",
+    "thumb": "img/institucional/ceramica.png",
+    "link": "https://c2tiapps.com/sites/027/index.aspx?emp=19857"
+  },
+  {
+    "nome": "lencoisecoaventura.com.br",
+    "categoria": "institucional",
+    "tags": ["Vinicius"],
+    "descricao": "Institucional de viagens, possui card de serviços em popup limpo.",
+    "thumb": "img/institucional/lencoisecoaventura.png",
+    "link": "https://c2tiapps.com/sites/027/index.aspx?emp=19811"
+  },
+  {
+    "nome": "liencorretorabh.com.br",
+    "categoria": "landing",
+    "tags": ["Vinicius"],
+    "descricao": "Landingpage para Corretora de Seguros, possui template de mudar.",
+    "thumb": "img/landingpage/lien.png",
+    "link": "https://liencorretorabh.com.br"
+  },
+    {
+    "nome": "movviuse.com.br",
+    "categoria": "loja",
+    "tags": ["Bruno"],
+    "descricao": "Loja de roupas personalizada.",
+    "thumb": "img/loja/movv.png",
+    "link": "https://movviuse.com.br"
+  },
+  {
+    "nome": "clinicathaysaneves.com.br",
+    "categoria": "landing",
+    "tags": ["Vinicius"],
+    "descricao": "Landing Page no modelo Chaiani, limpo.",
+    "thumb": "img/landingpage/clinicathaysaneves.png",
+    "link": "https://c2tiapps.com/sites/032/index.aspx?emp=19404"
+  },
+    {
+    "nome": "nicetaped.com",
+    "categoria": "institucional",
+    "tags": ["Vinicius"],
+    "descricao": "Institucional simples em modelo limpo.",
+    "thumb": "img/institucional/taped.png",
+    "link": "https://c2tiapps.com/sites/027/index.aspx?emp=19265"
+  }
+]
