@@ -1,58 +1,192 @@
 [
   {
+    "id": "usenaka",
     "nome": "usenaka.com",
     "categoria": "loja",
+    "segmento": "Moda",
     "tags": ["Vinicius"],
     "descricao": "Loja de roupas em modelo novo.",
     "thumb": "img/loja/usenaka.png",
     "link": "https://usenaka.com/"
   },
   {
+    "id": "ceramica-da-reserva",
     "nome": "ceramicadareserva.com.br",
     "categoria": "institucional",
+    "segmento": "Construção",
     "tags": ["Vinicius"],
     "descricao": "Institucional feito para simular loja.",
     "thumb": "img/institucional/ceramica.png",
     "link": "https://c2tiapps.com/sites/027/index.aspx?emp=19857"
   },
   {
+    "id": "lencois-eco-aventura",
     "nome": "lencoisecoaventura.com.br",
     "categoria": "institucional",
+    "segmento": "Turismo",
     "tags": ["Vinicius"],
     "descricao": "Institucional de viagens, possui card de serviços em popup limpo.",
     "thumb": "img/institucional/lencoisecoaventura.png",
     "link": "https://c2tiapps.com/sites/027/index.aspx?emp=19811"
   },
   {
+    "id": "lien-corretora",
     "nome": "liencorretorabh.com.br",
     "categoria": "landing",
+    "segmento": "Seguros",
     "tags": ["Vinicius"],
     "descricao": "Landingpage para Corretora de Seguros, possui template de mudar.",
     "thumb": "img/landingpage/lien.png",
     "link": "https://liencorretorabh.com.br"
   },
-    {
+  {
+    "id": "movvi-use",
     "nome": "movviuse.com.br",
     "categoria": "loja",
+    "segmento": "Moda",
     "tags": ["Bruno"],
     "descricao": "Loja de roupas personalizada.",
     "thumb": "img/loja/movv.png",
     "link": "https://movviuse.com.br"
   },
   {
+    "id": "clinica-thaysa-neves",
     "nome": "clinicathaysaneves.com.br",
     "categoria": "landing",
+    "segmento": "Saúde",
     "tags": ["Vinicius"],
     "descricao": "Landing Page no modelo Chaiani, limpo.",
     "thumb": "img/landingpage/clinicathaysaneves.png",
     "link": "https://c2tiapps.com/sites/032/index.aspx?emp=19404"
   },
-    {
+  {
+    "id": "nice-taped",
     "nome": "nicetaped.com",
     "categoria": "institucional",
+    "segmento": "Pintura Predial",
     "tags": ["Vinicius"],
     "descricao": "Institucional simples em modelo limpo.",
     "thumb": "img/institucional/taped.png",
     "link": "https://c2tiapps.com/sites/027/index.aspx?emp=19265"
+  },
+  {
+    "id": "engjp",
+    "nome": "engjp.com.br",
+    "categoria": "institucional",
+    "segmento": "Engenharia",
+    "tags": ["Vinicius"],
+    "descricao": "Institucional simples em modelo do Bruno ajustado, limpo.",
+    "thumb": "img/institucional/engjp.png",
+    "link": "https://c2tiapps.com/sites/027/index.aspx?emp=20257"
+  },
+  {
+    "id": "elevador-monta-carga",
+    "nome": "elevadormontacarga.com.br",
+    "categoria": "institucional",
+    "segmento": "Indústria",
+    "tags": ["Bruno"],
+    "descricao": "Institucional simples em modelo do Bruno limpo.",
+    "thumb": "img/institucional/elevador.png",
+    "link": "https://c2tiapps.com/sites/027/index.aspx?emp=19882"
+  },
+  {
+    "id": "rision-odontologia",
+    "nome": "risionodontologia.com.br",
+    "categoria": "institucional",
+    "segmento": "Odontologia",
+    "tags": ["Vinicius"],
+    "descricao": "Institucional limpo com menu off-canvas.",
+    "thumb": "img/institucional/rision.png",
+    "link": "https://c2tiapps.com/sites/027/index.aspx?emp=15611"
+  },
+  {
+    "id": "vetpi",
+    "nome": "vetpi.com.br",
+    "categoria": "landing",
+    "segmento": "Veterinária",
+    "tags": ["Vinicius"],
+    "descricao": "Landingpage limpa em modelo contabisaude, possui cards em swipper e popup para profissionais.",
+    "thumb": "img/landingpage/vetpi.png",
+    "link": "https://c2tiapps.com/sites/032/index.aspx?emp=20128"
+  },
+  {
+    "id": "altrex-sso",
+    "nome": "altrexsso.com.br",
+    "categoria": "institucional",
+    "segmento": "Segurança do Trabalho",
+    "tags": ["Vinicius"],
+    "descricao": "Institucional com home curva, limpo.",
+    "thumb": "img/institucional/altrex.png",
+    "link": "https://c2tiapps.com/sites/027/index.aspx?emp=20282"
+  },
+  {
+    "id": "habacuque-motors",
+    "nome": "habacuquemotors.com.br",
+    "categoria": "institucional",
+    "segmento": "Automotivo",
+    "tags": ["Vinicius"],
+    "descricao": "Institucional de venda de carros, limpo.",
+    "thumb": "img/institucional/haba.png",
+    "link": "https://c2tiapps.com/sites/033/index.aspx?emp=20085"
+  },
+  {
+    "id": "mariana-ghedini",
+    "nome": "marianaghediniadvocacia.com.br",
+    "categoria": "landing",
+    "segmento": "Advocacia",
+    "tags": ["Vinicius"],
+    "descricao": "Landing page elegante, limpo.",
+    "thumb": "img/landingpage/mariana.png",
+    "link": "https://c2tiapps.com/sites/032/index.aspx?emp=20087"
+  },
+  {
+    "id": "ubauna",
+    "nome": "ubauna.com",
+    "categoria": "landing",
+    "segmento": "Provedor de Internet",
+    "tags": ["Vinicius"],
+    "descricao": "Landing page simples para provedor de internet, possui boa seção de planos.",
+    "thumb": "img/landingpage/ubauna.png",
+    "link": "https://ubauna.com/"
+  },
+  {
+    "id": "dra-silvia-saad",
+    "nome": "drasilviasaad.com.br",
+    "categoria": "landing",
+    "segmento": "Saúde",
+    "tags": ["Vinicius"],
+    "descricao": "Landing page simples para medicina, feita a partir do modelo ContabiSaude.",
+    "thumb": "img/landingpage/saad.png",
+    "link": "https://c2tiapps.com/sites/032/index.aspx?emp=19445"
+  },
+  {
+    "id": "jessica-schumacher",
+    "nome": "jessicaschumacher.com.br",
+    "categoria": "landing",
+    "segmento": "Nutrição",
+    "tags": ["Vinicius"],
+    "descricao": "Landing page personalizada para nutricionista, modelo clean e limpo.",
+    "thumb": "img/landingpage/schumacher.png",
+    "link": "https://c2tiapps.com/sites/032/index.aspx?emp=21097"
+  },
+  {
+    "id": "paula-mdallelaste",
+    "nome": "paulamdallelaste.com.br",
+    "categoria": "landing",
+    "segmento": "Advocacia",
+    "tags": ["Vinicius"],
+    "descricao": "Landing page simples para advocacia.",
+    "thumb": "img/landingpage/dalle.png",
+    "link": "https://c2tiapps.com/sites/032/index.aspx?emp=21095"
+  },
+  {
+    "id": "pao-de-queijo-pedra-azul",
+    "nome": "paodequeijopedraazul.com.br",
+    "categoria": "landing",
+    "segmento": "Alimentação",
+    "tags": ["Vinicius"],
+    "descricao": "Landing page simples para comida e afins, bons cards de produtos.",
+    "thumb": "img/landingpage/paodequeijo.png",
+    "link": "https://c2tiapps.com/sites/032/index.aspx?emp=21168"
   }
 ]

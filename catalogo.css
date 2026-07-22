@@ -1,259 +1,1008 @@
-/* ==================================================
-   BASE
-================================================== */
+/* =========================================================
+   TRANSIÇÕES GLOBAIS
+========================================================= */
 
-.cat-body {
-  background: #f4f6f8;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  color: #1f2937;
+* {
+  transition:
+    background .25s ease,
+    color .25s ease,
+    border .25s ease,
+    box-shadow .25s ease,
+    transform .25s ease;
 }
 
-/* ==================================================
+/* =========================================================
+   TEMA LIGHT
+========================================================= */
+
+:root {
+
+  --cat-bg-body: #f4f6f8;
+  --cat-bg-header: #ffffff;
+  --cat-bg-card: #ffffff;
+
+  --cat-border: #e5e7eb;
+
+  --cat-text-main: #1f2937;
+  --cat-text-muted: #6b7280;
+
+  --cat-link: #2563eb;
+
+  /* Categorias */
+
+  --cat-inst-main: #2563eb;
+  --cat-inst-soft: #e0e7ff;
+  --cat-inst-text: #1e3a8a;
+
+  --cat-land-main: #0f8b31;
+  --cat-land-soft: #cffafe;
+  --cat-land-text: #155e75;
+
+  --cat-loja-main: #f59e0b;
+  --cat-loja-soft: #fef3c7;
+  --cat-loja-text: #92400e;
+
+  /* Autores */
+
+  --cat-vinicius: #1da373;
+  --cat-bruno: #ff0000;
+
+  --cat-outro-bg: #e5e7eb;
+  --cat-outro-text: #374151;
+
+  /* Segmento */
+
+  --cat-segment-bg: #c6ffc7;
+  --cat-segment-text: #000;
+
+  /* Favorito */
+
+  --cat-favorite: #f59e0b;
+
+}
+
+/* =========================================================
+   DARK
+========================================================= */
+
+[data-theme="dark"] {
+
+  --cat-bg-body: #0f172a;
+  --cat-bg-header: #020617;
+  --cat-bg-card: #020617;
+
+  --cat-border: #1e293b;
+
+  --cat-text-main: #e5e7eb;
+  --cat-text-muted: #94a3b8;
+
+  --cat-link: #60a5fa;
+
+  --cat-inst-soft: #1e3a8a;
+  --cat-inst-text: #bfd0ff;
+
+  --cat-land-soft: #155e75;
+  --cat-land-text: #b8f3ff;
+
+  --cat-loja-soft: #92400e;
+  --cat-loja-text: #ffd3a1;
+
+  --cat-outro-bg: #334155;
+  --cat-outro-text: #f1f5f9;
+
+  --cat-segment-bg: #312e81;
+  --cat-segment-text: #c7d2fe;
+
+}
+
+/* =========================================================
+   BASE
+========================================================= */
+
+.cat-body {
+
+  background: var(--cat-bg-body);
+
+  color: var(--cat-text-main);
+
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+}
+
+/* =========================================================
    HEADER
-================================================== */
+========================================================= */
 
 .cat-header {
-  background: #ffffff;
-  border-bottom: 1px solid #e5e7eb;
-  padding: 14px 0;
+
+  background: var(--cat-bg-header);
+
+  border-bottom: 1px solid var(--cat-border);
+
+  padding: 14px 18px;
+
   position: sticky;
+
   top: 0;
-  z-index: 20;
+
+  z-index: 50;
+
 }
 
 .cat-title {
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: -.2px;
+
   margin: 0;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  letter-spacing: -.2px;
+
 }
 
 .cat-header .form-control {
-  height: 38px;
+
+  height: 40px;
+
+  border-radius: 6px;
+
+  background: var(--cat-bg-card);
+
+  color: var(--cat-text-main);
+
+  border: 1px solid var(--cat-border);
+
   font-size: 14px;
+  max-width: 600px;
+
 }
 
-/* ==================================================
-   CONTEÚDO
-================================================== */
+.cat-header .form-control::placeholder {
+
+  color: var(--cat-text-muted);
+
+}
+
+.cat-header .btn {
+
+  height: 40px;
+
+}
+
+/* =========================================================
+   MAIN
+========================================================= */
 
 .cat-main {
+
   padding: 24px;
+
 }
 
-/* ==================================================
+/* =========================================================
+   RESULTADOS
+========================================================= */
+
+.cat-resultado {
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+}
+
+.cat-filtros {
+
+  color: var(--cat-text-muted);
+
+  font-size: 12px;
+
+}
+
+/* =========================================================
    CARD
-================================================== */
+========================================================= */
 
 .cat-card {
-  background: #ffffff;
-  border-radius: 12px;
-  border: 1px solid #e5e7eb;
-  overflow: hidden;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
+
   position: relative;
-  transition: box-shadow .25s ease, transform .25s ease;
+
+  display: flex;
+
+  flex-direction: column;
+
+  overflow: hidden;
+
+  height: 100%;
+
+  background: var(--cat-bg-card);
+
+  border: 1px solid var(--cat-border);
+
+  border-radius: 0;
+
+  cursor: pointer;
+
 }
 
 .cat-card:hover {
-  box-shadow: 0 18px 35px rgba(0,0,0,.08);
+
   transform: translateY(-4px);
+
+  box-shadow: 0 18px 35px rgba(0, 0, 0, .08);
+
 }
 
-/* Faixa superior por categoria */
 .cat-card::before {
+
   content: "";
-  height: 4px;
-  width: 100%;
+
   position: absolute;
-  top: 0;
+
   left: 0;
+
+  top: 0;
+
+  width: 100%;
+
+  height: 7px;
+
 }
 
-/* ==================================================
-   HIERARQUIA POR CATEGORIA
-================================================== */
+/* =========================================================
+   CORES
+========================================================= */
 
-/* Institucional */
 .cat-institucional::before {
-  background: #2563eb;
+
+  background: var(--cat-inst-main);
+
 }
 
-.cat-institucional {
-  border: 10px solid #2563eb;
-}
-
-/* Landing Page */
 .cat-landing::before {
-  background: #0f8b31;
+
+  background: var(--cat-land-main);
+
 }
 
-.cat-landing {
-  border: 10px solid #0f8b31;
-}
-
-/* Loja Virtual */
 .cat-loja::before {
-  background: #f59e0b;
+
+  background: var(--cat-loja-main);
+
 }
 
-.cat-loja {
-  border: 10px solid #f59e0b;
+/* =========================================================
+   BOTÕES SUPERIORES
+========================================================= */
+
+.cat-card-actions {
+
+  position: absolute;
+
+  right: 12px;
+
+  top: 16px;
+
+  z-index: 30;
+
+  display: flex;
+
+  gap: 8px;
+
 }
 
-/* ==================================================
+.cat-card-actions button {
+
+  width: 34px;
+
+  height: 34px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, .95);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, .12);
+
+}
+
+[data-theme="dark"] .cat-card-actions button {
+
+  background: #1e293b;
+
+  color: #fff;
+
+}
+
+.cat-card-actions button:hover {
+
+  transform: translateY(-2px);
+
+}
+
+/* =========================================================
+   FAVORITOS
+========================================================= */
+
+.cat-favorite-btn {
+
+  color: #9ca3af;
+
+}
+
+.cat-favorite-btn.active {
+
+  color: var(--cat-favorite);
+
+}
+
+.cat-favorite-btn:hover {
+
+  color: var(--cat-favorite);
+
+}
+
+/* =========================================================
+   PREVIEW
+========================================================= */
+
+.cat-preview-btn {
+
+  color: var(--cat-text-main);
+
+}
+
+/* =========================================================
    THUMB
-================================================== */
+========================================================= */
 
 .cat-card-thumb {
-  height: auto;
+
+  overflow: hidden;
+
   background: #d1d5db;
+
 }
 
 .cat-card-thumb img {
+
   width: 100%;
-  height: 100%;
+
+  display: block;
+
+  aspect-ratio: 16/10;
+
   object-fit: cover;
+
 }
 
-/* ==================================================
+/* =========================================================
    BODY
-================================================== */
+========================================================= */
 
 .cat-card-body {
-  padding: 16px 18px 18px;
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-}
 
-/* ==================================================
-   TÍTULO
-================================================== */
+  display: flex;
+
+  flex-direction: column;
+
+  flex-grow: 1;
+
+  padding: 18px;
+
+}
 
 .cat-card-nome {
+
+  margin-bottom: 8px;
+
   font-size: 16px;
-  font-weight: 700;
+
+  font-weight: 600;
+
   letter-spacing: -.3px;
-  margin-bottom: 6px;
+
 }
 
-/* ==================================================
-   META (CATEGORIA + AUTOR)
-================================================== */
+/* =========================================================
+   META
+========================================================= */
 
 .cat-card-meta {
+
   display: flex;
-  gap: 6px;
+
   flex-wrap: wrap;
-  margin-bottom: 10px;
+
+  gap: 6px;
+
+  margin-bottom: 12px;
+
 }
 
-/* Categoria */
 .cat-card-categoria {
-  font-size: 12px;
-  padding: 4px 20px;
-  border-radius: 999px;
-  font-weight: 700;
+
+  font-size: 11px;
+
   text-transform: uppercase;
+
   letter-spacing: .6px;
-  opacity: .85;
+
+  font-weight: 700;
+
+  border-radius: 999px;
+
+  padding: 4px 12px;
+
 }
 
-/* Cores categoria */
 .cat-cat-institucional {
-  background: #e0e7ff;
-  color: #1e3a8a;
+
+  background: var(--cat-inst-soft);
+
+  color: var(--cat-inst-text);
+
 }
 
 .cat-cat-landing {
-  background: #cffafe;
-  color: #155e75;
+
+  background: var(--cat-land-soft);
+
+  color: var(--cat-land-text);
+
 }
 
 .cat-cat-loja {
-  background: #fef3c7;
-  color: #92400e;
+
+  background: var(--cat-loja-soft);
+
+  color: var(--cat-loja-text);
+
 }
 
-/* ==================================================
-   TAGS (AUTORIA)
-================================================== */
+/* =========================================================
+   SEGMENTO
+========================================================= */
+
+.cat-tag-segmento {
+
+  background: var(--cat-segment-bg);
+
+  color: var(--cat-segment-text);
+
+  font-size: 11px;
+
+  padding: 4px 10px;
+
+  border-radius: 999px;
+
+  font-weight: 600;
+
+}
+
+/* =========================================================
+   TAGS
+========================================================= */
 
 .cat-tag {
-  font-size: 12px;
-  padding: 4px 15px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 4px 10px;
+
   border-radius: 999px;
-  font-weight: 500;
-  text-transform: uppercase;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  line-height: 1;
+
 }
 
-/* Hierarquia visual dos autores */
 .cat-tag-vinicius {
-  background: #1da373;
-  color: #ffffff;
+
+  background: rgba(29, 163, 115, .12);
+
+  color: var(--cat-vinicius);
+
 }
 
 .cat-tag-bruno {
-  background: #ff0000;
-  color: #ffffff;
+
+  background: rgba(255, 0, 0, .10);
+
+  color: var(--cat-bruno);
+
 }
 
 .cat-tag-outro {
-  background: #e5e7eb;
-  color: #374151;
+
+  background: var(--cat-outro-bg);
+
+  color: var(--cat-outro-text);
+
 }
 
-/* ==================================================
+/* =========================================================
    DESCRIÇÃO
-================================================== */
+========================================================= */
 
 .cat-card-descricao {
-  font-size: 13px;
-  color: #4b5563;
-  line-height: 1.5;
+
+  margin-bottom: 18px;
+
+  color: var(--cat-text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.6;
+
   flex-grow: 1;
+
 }
 
-/* ==================================================
+/* =========================================================
    LINK
-================================================== */
+========================================================= */
 
 .cat-card-link {
-  margin-top: 14px;
-  font-size: 13px;
-  font-weight: 700;
-  color: #2563eb;
-  text-decoration: none;
-  align-self: flex-start;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  margin-top: auto;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: var(--cat-link);
+
 }
 
-.cat-card-link:hover {
-  text-decoration: underline;
+.cat-card:hover .cat-card-link {
+
+  gap: 10px;
+
 }
 
-/* ==================================================
+/* =========================================================
+   FAVORITOS (FILTRO)
+========================================================= */
+
+.cat-tabs{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin:18px 0 24px;
+
+    border-bottom:1px solid var(--cat-border);
+
+}
+
+.cat-tab{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:12px 16px;
+
+    border:none;
+
+    border-bottom:3px solid transparent;
+
+    background:none;
+
+    color:var(--cat-text-muted);
+
+    font-size:14px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+}
+
+.cat-tab:hover{
+
+    color:var(--cat-text-main);
+
+    background:rgba(0,0,0,.03);
+
+}
+
+[data-theme="dark"] .cat-tab:hover{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+.cat-tab.active{
+
+    color:var(--cat-text-main);
+
+    border-bottom-color:var(--cat-link);
+
+}
+
+.cat-tab-count{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-width:24px;
+
+    height:24px;
+
+    padding:0 8px;
+
+    border-radius:999px;
+
+    background:var(--cat-border);
+
+    color:var(--cat-text-main);
+
+    font-size:12px;
+
+    font-weight:700;
+
+}
+
+[data-theme="dark"] .cat-tab-count{
+
+    background:#334155;
+
+}
+
+@media(max-width:768px){
+
+    .cat-tabs{
+
+        overflow-x:auto;
+
+        white-space:nowrap;
+
+        margin:14px 0 20px;
+
+        padding-bottom:2px;
+
+    }
+
+    .cat-tabs::-webkit-scrollbar{
+
+        display:none;
+
+    }
+
+}
+
+/* =========================================================
+   MODAL PREVIEW
+========================================================= */
+
+#previewModal .modal-content {
+
+  border: none;
+
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  background: var(--cat-bg-card);
+
+  color: var(--cat-text-main);
+
+}
+
+#previewModal .modal-header {
+
+  border-bottom: 1px solid var(--cat-border);
+
+  padding: 16px 20px;
+
+}
+
+#previewModal .modal-title {
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+}
+
+#previewModal .modal-body {
+
+  padding: 20px;
+
+  background: var(--cat-bg-body);
+
+}
+
+#previewImage {
+
+  width: 100%;
+
+  border-radius: 8px;
+
+  border: 1px solid var(--cat-border);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .10);
+
+}
+
+#previewModal .btn-close {
+
+  filter: var(--cat-close-filter, none);
+
+}
+
+[data-theme="dark"] {
+
+  --cat-close-filter: invert(1);
+
+}
+
+/* =========================================================
+   BOTÕES
+========================================================= */
+
+.cat-header .btn-outline-secondary {
+
+  border-color: var(--cat-border);
+
+  color: var(--cat-text-main);
+
+  background: transparent;
+
+}
+
+.cat-header .btn-outline-secondary:hover {
+
+  background: var(--cat-bg-card);
+
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+
+  width: 10px;
+
+  height: 10px;
+
+}
+
+::-webkit-scrollbar-track {
+
+  background: var(--cat-bg-body);
+
+}
+
+::-webkit-scrollbar-thumb {
+
+  background: #bfc6d1;
+
+  border-radius: 999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+  background: #9aa3af;
+
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+
+  background: #020617;
+
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+
+  background: #334155;
+
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+
+  background: #475569;
+
+}
+
+/* =========================================================
    RESPONSIVO
-================================================== */
+========================================================= */
 
-@media (max-width: 991px) {
+@media (max-width:991px) {
+
   .cat-main {
-    padding: 16px;
+
+    padding: 18px;
+
   }
 
-  .cat-card-thumb {
-    height: 150px;
+  #filtrosWrapper {
+
+    width: 100%;
+
+    margin-top: 18px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
   }
+
+  #filtrosWrapper .form-control {
+
+    max-width: none !important;
+
+    width: 100%;
+
+  }
+
+  .form-check {
+
+    margin-top: 4px;
+
+  }
+
 }
 
-@media (max-width: 575px) {
-  .cat-card-thumb {
-    height: 130px;
+@media (max-width:768px) {
+
+  .cat-header {
+
+    padding: 14px;
+
+  }
+
+  .cat-title {
+
+    font-size: 17px;
+
+  }
+
+  .cat-card-body {
+
+    padding: 16px;
+
+  }
+
+  .cat-card-actions {
+
+    top: 12px;
+
+    right: 12px;
+
+  }
+
+  .cat-card-actions button {
+
+    width: 32px;
+
+    height: 32px;
+
+    font-size: 14px;
+
+  }
+
+}
+
+@media (max-width:576px) {
+
+  .cat-main {
+
+    padding: 14px;
+
+  }
+
+  .cat-card-thumb img {
+
+    aspect-ratio: 16/11;
+
   }
 
   .cat-card-nome {
+
     font-size: 15px;
+
   }
+
+  .cat-card-descricao {
+
+    font-size: 13px;
+
+  }
+
+  #previewModal .modal-dialog {
+
+    margin: .75rem;
+
+  }
+
+  #previewModal .modal-body {
+
+    padding: 12px;
+
+  }
+
+}
+
+/* =========================================================
+   ANIMAÇÕES
+========================================================= */
+
+@keyframes catFade {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(12px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: none;
+
+  }
+
+}
+
+.cat-card {
+
+  animation: catFade .35s ease;
+
+}
+
+@media (min-width: 992px) {
+    .d-lg-flex {
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
+    }
 }
